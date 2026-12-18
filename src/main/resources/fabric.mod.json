@@ -1,0 +1,19 @@
+{
+  "schemaVersion": 1,
+  "id": "mythoria",
+  "version": "${version}",
+  "name": "Mythoria: Lost Realms",
+  "description": "A dark fantasy singleplayer adventure expansion.",
+  "environment": "*",
+  "entrypoints": {
+    "main": [
+      "pl.mythoria.Mythoria"
+    ]
+  },
+  "depends": {
+    "fabricloader": ">=0.19.5",
+    "minecraft": "26.3",
+    "java": ">=25",
+    "fabric-api": "*"
+  }
+}
